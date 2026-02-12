@@ -1,0 +1,675 @@
+{
+  "name": "CAI theme",
+  "$schema": "themeSchema.json",
+  "background": "#ffffff",
+  "foreground": "#3D3D3D",
+  "tableAccent": "#565656",
+  "dataColors": [
+    "#73B1B5",
+    "#007079",
+    "#ABCED1",
+    "#7D9EA3",
+    "#C9E0E2",
+    "#8C1159",
+    "#919BA2",
+    "#E6E6E6",
+    "#3599B8",
+    "#DFBFBF",
+    "#4AC5BB",
+    "#5F6B6D",
+    "#FB8281",
+    "#F4D25A",
+    "#7F898A",
+    "#A4DDEE",
+    "#FDAB89",
+    "#B687AC",
+    "#28738A",
+    "#A78F8F",
+    "#168980",
+    "#293537",
+    "#BB4A4A",
+    "#B59525",
+    "#475052",
+    "#6A9FB0",
+    "#BD7150",
+    "#7B4F71",
+    "#1B4D5C",
+    "#706060",
+    "#0F5C55",
+    "#1C2325"
+  ],
+  "bad": "#EB0000",
+  "neutral": "#F4C90F",
+  "good": "#4BB748",
+  "minimum": "#C9E0E2",
+  "center": "#73B1B5",
+  "maximum": "#007079",
+  "fourthLevelElements": "#007079",
+  "firstLevelElements": "#000000",
+  "thirdLevelElements": "#007079",
+  "textClasses": {
+    "label": { "color": "#565656", "fontFace": "Segoe UI", "fontSize": 9 },
+    "title": { "color": "#3D3D3D", "fontFace": "Segoe UI", "fontSize": 8 },
+    "callout": { "color": "#565656", "fontFace": "Segoe UI", "fontSize": 12 },
+    "header": { "color": "#565656", "fontFace": "Segoe UI", "fontSize": 10 },
+    "largeLabel": {
+      "color": "#3D3D3D",
+      "fontFace": "Segoe UI",
+      "fontSize": 12
+    },
+    "smallLabel": { "color": "#007079", "fontFace": "Segoe UI", "fontSize": 8 }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "general": [{ "responsive": true, "keepLayerOrder": true }],
+        "*": [
+          {
+            "wordWrap": false,
+            "concatenateLabels": false,
+            "transparency": 0,
+            "weight": 2,
+            "labelDisplayUnits": 1
+          }
+        ],
+        "visualHeader": [
+          {
+            "foreground": { "solid": { "color": "#007079" } },
+            "show": true,
+            "showDrillDownExpandButton": false,
+            "showFilterRestatementButton": false,
+            "showOptionsMenu": true,
+            "showSeeDataLayoutToggleButton": false,
+            "showPinButton": false,
+            "showDrillDownLevelButton": false,
+            "showDrillToggleButton": false,
+            "showDrillUpButton": false,
+            "showDrillRoleSelector": false,
+            "showVisualErrorButton": false,
+            "showVisualWarningButton": false,
+            "showVisualInformationButton": false
+          }
+        ],
+        "visualTooltip": [
+          {
+            "titleFontColor": { "solid": { "color": "#3D3D3D" } },
+            "valueFontColor": { "solid": { "color": "#565656" } },
+            "background": { "solid": { "color": "#F7F7F7" } }
+          }
+        ],
+        "outspacePane": [
+          {
+            "foregroundColor": { "solid": { "color": "#3D3D3D" } },
+            "titleSize": 12,
+            "headerSize": 10,
+            "backgroundColor": { "solid": { "color": "#f7f7f7" } },
+            "borderColor": { "solid": { "color": "#BBBBBB" } }
+          }
+        ],
+        "filterCard": [
+          {},
+          {
+            "$id": "Applied",
+            "foregroundColor": { "solid": { "color": "#007079" } },
+            "backgroundColor": { "solid": { "color": "#FFFFFF" } },
+            "borderColor": { "solid": { "color": "#BBBBBB" } },
+            "transparency": 0
+          },
+          {
+            "$id": "Available",
+            "foregroundColor": { "solid": { "color": "#3D3D3D" } },
+            "borderColor": { "solid": { "color": "#BBBBBB" } },
+            "radius": 25
+          }
+        ],
+        "categoryAxis": [
+          { "gridlineStyle": "solid", "fontSize": 8, "showAxisTitle": true }
+        ],
+        "valueAxis": [
+          {
+            "show": false,
+            "gridlineStyle": "solid",
+            "secStart": 0,
+            "fontSize": 8,
+            "showAxisTitle": true
+          }
+        ],
+        "values": [
+          {
+            "backColorSecondary": { "solid": { "color": "#f7f7f7" } },
+            "backColorPrimary": { "solid": { "color": "#f7f7f7" } }
+          }
+        ],
+        "title": [{ "fontSize": 12, "fontFamily": "Segoe UI", "bold": true }],
+        "subTitle": [{ "show": false, "fontSize": 10 }],
+        "divider": [
+          {
+            "show": false,
+            "ignorePadding": false,
+            "color": { "solid": { "color": "#EB0037" } },
+            "width": 2
+          }
+        ],
+        "spacing": [{ "verticalSpacing": 10 }],
+        "padding": [{ "bottom": 20, "left": 20, "right": 20, "top": 20 }],
+        "background": [
+          { "show": true, "color": { "solid": { "color": "#f7f7f7" } } }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#DCDCDC" } },
+            "radius": 5
+          }
+        ],
+        "grid": [
+          {
+            "gridHorizontalColor": { "solid": { "color": "#DCDCDC" } },
+            "outlineColor": { "solid": { "color": "#f7f7f7" } },
+            "gridHorizontal": true,
+            "rowPadding": 5
+          }
+        ],
+        "legend": [
+          {
+            "showTitle": false,
+            "fontSize": 8,
+            "legendMarkerRendering": "lineAndMarker",
+            "position": "TopRight"
+          }
+        ],
+        "Fill": [{ "show": true, "transparency": 0 }],
+        "columnHeaders": [
+          {
+            "fontFamily": "Segoe UI Semibold",
+            "fontSize": 10,
+            "autoSizeColumnWidth": false,
+            "backColor": { "solid": { "color": "#f7f7f7" } }
+          }
+        ],
+        "rowHeaders": [{ "stepped": true, "showExpandCollapseButtons": true }],
+        "total": [
+          {
+            "fontFamily": "Segoe UI Semibold",
+            "totals": false,
+            "bold": false,
+            "fontSize": 9
+          }
+        ],
+        "rowTotal": [
+          {
+            "fontFamily": "Segoe UI Semibold",
+            "totals": false,
+            "bold": false,
+            "fontSize": 9
+          }
+        ],
+        "lineStyles": [{ "strokeWidth": 2 }],
+        "labels": [{ "show": true }]
+      }
+    },
+
+    "pivotTable": {
+      "*": {
+        "rowHeaders": [{ "backColor": { "solid": { "color": "#f7f7f7" } } }]
+      }
+    },
+    "card": {
+      "*": {
+        "padding": [{ "top": 5, "bottom": 5, "left": 5, "right": 5 }],
+        "labels": [
+          { "color": { "solid": { "color": "#000000" } }, "fontSize": 14 }
+        ],
+        "categoryLabels": [
+          { "color": { "solid": { "color": "#007079" } }, "fontSize": 10 }
+        ]
+      }
+    },
+    "slicer": {
+      "*": {
+        "padding": [{ "top": 5, "bottom": 0, "left": 0, "right": 0 }],
+        "border": [{ "show": false }],
+        "background": [{ "color": { "solid": { "color": "#007079" } } }],
+        "general": [{ "outlineColor": { "solid": { "color": "#007079" } } }],
+        "items": [{ "outlineStyle": 0, "textSize": 8 }]
+      }
+    },
+    "textbox": {
+      "*": {
+        "padding": [{ "bottom": 0, "left": 0, "right": 0, "top": 0 }],
+        "background": [{ "show": false }],
+        "border": [{ "show": false }]
+      }
+    },
+    "cardVisual": {
+      "*": {
+        "background": [
+          { "show": true, "color": { "solid": { "color": "#ffffff" } } }
+        ],
+        "border": [
+          {
+            "show": false,
+            "radius": 5,
+            "color": { "solid": { "color": "#DCDCDC" } }
+          }
+        ],
+        "accentBar": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#007079" } },
+            "$id": "default"
+          }
+        ],
+        "padding": [
+          {
+            "bottom": 0,
+            "left": 0,
+            "right": 0,
+            "top": 0,
+            "topMargin": 0,
+            "paddingSelection": "Custom",
+            "bottomMargin": 0,
+            "leftMargin": 0,
+            "rightMargin": 0
+          }
+        ],
+        "shapeCustomRectangle": [{ "rectangleRoundedCurve": 5 }],
+        "value": [
+          {
+            "$id": "default",
+            "fontColor": { "solid": { "color": "#000000" } },
+            "fontSize": 10,
+            "horizontalAlignment": "center",
+            "showBlankAs": "0",
+            "labelDisplayUnits": 1
+          }
+        ],
+        "label": [
+          {
+            "$id": "default",
+            "fontColor": { "solid": { "color": "#000000" } },
+            "fontSize": 8,
+            "position": "aboveValue"
+          }
+        ],
+        "fillCustom": [
+          {
+            "$id": "default",
+            "transparency": 0,
+            "fillColor": { "solid": { "color": "#f7f7f7" } }
+          }
+        ],
+        "outline": [
+          {
+            "$id": "default",
+            "lineColor": { "solid": { "color": "#dcdcdc" } },
+            "weight": 1,
+            "show": true
+          }
+        ],
+        "overFlow": [{ "overFlowStyle": 1 }],
+        "layout": [
+          { "orientation": 0 },
+          { "rowCount": 1 },
+          { "columnCount": 8 },
+          { "rowPadding": 5 },
+          { "columnPadding": 5 },
+          { "customizePadding": true },
+          { "alignment": "center" },
+          {
+            "$id": "default",
+            "paddingUniform": 0,
+            "lineColor": { "solid": { "color": "#DCDCDC" } }
+          }
+        ],
+        "spacing": [
+          {
+            "$id": "default",
+            "customizeSpacing": true,
+            "verticalSpacing": 0,
+            "spaceBelowSubTitle": 0
+          }
+        ]
+      }
+    },
+    "advancedSlicerVisual": { "*": { "border": [{ "show": true }] } },
+    "pageNavigator": {
+      "*": {
+        "padding": [{ "top": 5, "bottom": 5, "left": 5, "right": 5 }],
+        "layout": [{ "cellPadding": 0 }],
+        "fill": [
+          {
+            "show": true,
+            "$id": "default",
+            "fillColor": { "solid": { "color": "#f7f7f7" } }
+          },
+          {
+            "show": true,
+            "$id": "selected",
+            "fillColor": { "solid": { "color": "#f7f7f7" } }
+          },
+          {
+            "show": true,
+            "$id": "disabled",
+            "color": { "solid": { "color": "#f7f7f7" } }
+          },
+          {
+            "show": true,
+            "$id": "hover",
+            "color": { "solid": { "color": "#f7f7f7" } }
+          }
+        ],
+        "text": [
+          {
+            "$id": "selected",
+            "fontColor": { "solid": { "color": "#007079" } }
+          },
+          {
+            "$id": "hover",
+            "fontColor": { "solid": { "color": "#007079" } }
+          },
+          { "$id": "default", "fontColor": { "solid": { "color": "#3D3D3D" } } }
+        ],
+        "border": [
+          { "show": true, "color": { "solid": { "color": "#DCDCDC" } } }
+        ],
+        "outline": [{ "show": false }],
+
+        "accentBar": [
+          { "show": true },
+          {
+            "$id": "selected",
+            "position": "Bottom",
+            "color": { "solid": { "color": "#007079" } }
+          },
+          {
+            "$id": "hover",
+            "position": "Bottom",
+            "color": { "solid": { "color": "#007079" } }
+          },
+          {
+            "$id": "default",
+            "position": "Bottom",
+            "color": { "solid": { "color": "#DCDCDC" } }
+          }
+        ]
+      }
+    },
+    "bookmarkNavigator": {
+      "*": {
+        "padding": [{ "top": 5, "bottom": 5, "left": 5, "right": 5 }],
+        "layout": [{ "cellPadding": 0 }],
+        "fill": [
+          {
+            "show": true,
+            "$id": "default",
+            "fillColor": { "solid": { "color": "#f7f7f7" } }
+          },
+          {
+            "show": true,
+            "$id": "selected",
+            "fillColor": { "solid": { "color": "#f7f7f7" } }
+          },
+          {
+            "show": true,
+            "$id": "disabled",
+            "color": { "solid": { "color": "#f7f7f7" } }
+          },
+          {
+            "show": true,
+            "$id": "hover",
+            "color": { "solid": { "color": "#f7f7f7" } }
+          }
+        ],
+        "text": [
+          {
+            "$id": "selected",
+            "fontColor": { "solid": { "color": "#007079" } }
+          },
+          {
+            "$id": "hover",
+            "fontColor": { "solid": { "color": "#007079" } }
+          },
+          { "$id": "default", "fontColor": { "solid": { "color": "#3D3D3D" } } }
+        ],
+        "border": [
+          { "show": true, "color": { "solid": { "color": "#DCDCDC" } } }
+        ],
+        "outline": [{ "show": false }],
+
+        "accentBar": [
+          { "show": true },
+          {
+            "$id": "selected",
+            "position": "Bottom",
+            "color": { "solid": { "color": "#007079" } }
+          },
+          {
+            "$id": "hover",
+            "position": "Bottom",
+            "color": { "solid": { "color": "#007079" } }
+          },
+          {
+            "$id": "default",
+            "position": "Bottom",
+            "color": { "solid": { "color": "#DCDCDC" } }
+          }
+        ]
+      }
+    },
+    "actionButton": {
+      "*": {
+        "padding": [{ "bottom": 0, "left": 0, "right": 0, "top": 0 }],
+        "outline": [
+          {
+            "show": true,
+            "$id": "default",
+            "lineColor": { "solid": { "color": "#007079" } },
+            "weight": 1
+          },
+          {
+            "show": true,
+            "$id": "selected",
+            "lineColor": { "solid": { "color": "#007079" } },
+            "weight": 1
+          },
+          {
+            "show": true,
+            "$id": "hover",
+            "lineColor": { "solid": { "color": "#004F55" } },
+            "weight": 1
+          }
+        ],
+        "text": [
+          {
+            "$id": "default",
+            "show": true,
+            "text": "Button",
+            "fontColor": { "solid": { "color": "#007079" } }
+          },
+          {
+            "$id": "disabled",
+            "show": true,
+            "text": "Button",
+            "fontColor": { "solid": { "color": "#dcdcdc" } }
+          },
+          {
+            "$id": "hover",
+            "show": true,
+            "text": "Button",
+            "fontColor": { "solid": { "color": "#004F55" } }
+          },
+          {
+            "$id": "selected",
+            "show": true,
+            "text": "Button",
+            "fontColor": { "solid": { "color": "#007079" } }
+          }
+        ],
+        "icon": [
+          { "lineWeight": 2 },
+          {
+            "$id": "default",
+            "lineWeight": 2,
+            "leftMargin": 5,
+            "rightMargin": 5,
+            "topMargin": 5,
+            "bottomMargin": 5,
+            "lineColor": { "solid": { "color": "#007079" } }
+          },
+          {
+            "$id": "disabled",
+            "lineWeight": 2,
+            "leftMargin": 5,
+            "rightMargin": 5,
+            "topMargin": 5,
+            "bottomMargin": 5,
+            "lineColor": { "solid": { "color": "#dcdcdc" } }
+          },
+          {
+            "$id": "hover",
+            "lineWeight": 2,
+            "leftMargin": 5,
+            "rightMargin": 5,
+            "topMargin": 5,
+            "bottomMargin": 5,
+            "lineColor": { "solid": { "color": "#004F55" } }
+          },
+          {
+            "$id": "selected",
+            "lineWeight": 2,
+            "leftMargin": 5,
+            "rightMargin": 5,
+            "topMargin": 5,
+            "bottomMargin": 5,
+            "lineColor": { "solid": { "color": "#007079" } }
+          }
+        ],
+        "shape": [{ "roundEdge": 5 }],
+        "border": [{ "show": false }]
+      }
+    },
+    "shape": {
+      "*": {
+        "padding": [{ "bottom": 0, "left": 0, "right": 0, "top": 0 }],
+        "background": [{ "color": { "solid": { "color": "#f7f7f7" } } }],
+        "fill": [
+          { "show": false, "fillColor": { "solid": { "color": "#F7F7F7" } } }
+        ],
+        "outline": [
+          { "show": false, "lineColor": { "solid": { "color": "#DCDCDC" } } }
+        ],
+        "text": [{ "fontColor": { "solid": { "color": "#007079" } } }]
+      }
+    },
+    "image": {
+      "*": {
+        "padding": [{ "bottom": 10, "left": 10, "right": 10, "top": 10 }],
+        "border": [{ "show": false }],
+        "background": [{ "show": false }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          { "transparency": 0, "color": { "solid": { "color": "#ffffff" } } }
+        ],
+        "outspace": [
+          { "color": { "solid": { "color": "#ffffff" } }, "transparency": 0 }
+        ]
+      }
+    },
+
+    "group": { "*": { "background": [{ "show": false }] } }
+  },
+  "foregroundNeutralSecondary": "#3D3D3D",
+  "backgroundLight": "#EAEAEA",
+  "foregroundNeutralTertiary": "#6F6F6F",
+  "backgroundNeutral": "#DCDCDC",
+  "icons": [
+    {
+      "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAACFSURBVHgB7Y+NCYAgEIVfzhDN0UbVJo1S4/WzQ51SIHJmpSKCHxzowXufAoWs2IBxoUEMZDnNISe4RC8PLuHKg0n08h3o7vMK9N4Ss/zaqbs8e0m4clPwW2Ir5wRvJIJZqIKKgjUww0EDTBQY9KwTelXL7bkfuDKfeBLYEIhMEaQXFNJzAqlZdPMoSz/QAAAAAElFTkSuQmCC",
+      "description": "RedArrpwUp"
+    },
+    {
+      "url": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAC7SURBVHgB7ZLNCcJAEIXfJq3oPSV4EdaNggUIxkqMlejFEsyKNytIAdqJmJghCv6RmT0EEtgP5rbvfcMygKdXxFaXNC6ZAC3jBR0VzE8mgiPmMI5EgqnV6e1e5HGmlxAyszpRQZhTlhUUQH3nCjuJhMqrzPYj2yTIJsdN9SqVSN7LKUNZViCVSMrreAPG6rV6iUokJHtutZKUs4IfyRdcORGC4bK/noeLAW0yci0XCf5JpOXO0HfRwNMrHonGWbvRlgAhAAAAAElFTkSuQmCC",
+      "description": "GreenArrpwDown"
+    },
+    {
+      "url": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTguNzk1MDggMTUuODc1TDQuNjI1MDggMTEuNzA1TDMuMjA1MDggMTMuMTE1TDguNzk1MDggMTguNzA1TDIwLjc5NTEgNi43MDUwMUwxOS4zODUxIDUuMjk1MDFMOC43OTUwOCAxNS44NzVaIiBmaWxsPSIjMDA3MDc5Ii8+Cjwvc3ZnPgo=",
+      "description": "check"
+    },
+    {
+      "url": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHBhdGggZD0iTTE5IDYuNDFMMTcuNTkgNUwxMiAxMC41OUw2LjQxIDVMNSA2LjQxTDEwLjU5IDEyTDUgMTcuNTlMNi40MSAxOUwxMiAxMy40MUwxNy41OSAxOUwxOSAxNy41OUwxMy40MSAxMkwxOSA2LjQxWiIgZmlsbD0iIzAwNzA3OSIvPgo8L3N2Zz4K",
+      "description": "clear"
+    },
+    {
+      "description": "Complete circle",
+      "url": "data:image/svg+xml;utf8, <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'> <circle cx='50' cy='50' r='40' fill='%234BB748' width='14' height='7'/></svg>"
+    },
+    {
+      "description": "Overdue circle",
+      "url": "data:image/svg+xml;utf8, <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'> <circle cx='50' cy='50' r='40' fill='%23EB0000' width='14' height='7'/></svg>"
+    },
+    {
+      "description": "In progress circle",
+      "url": "data:image/svg+xml;utf8, <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'> <circle cx='50' cy='50' r='40' fill='%230084C4' width='14' height='7'/></svg>"
+    },
+    {
+      "description": "Not started circle",
+      "url": "data:image/svg+xml;utf8, <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'> <circle cx='50' cy='50' r='40' fill='%23DCDCDC' width='14' height='7'/></svg>"
+    },
+    {
+      "description": "PB circle",
+      "url": "data:image/svg+xml;utf8, <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'> <circle cx='50' cy='50' r='40' fill='%23FBCA36' width='14' height='7'/></svg>"
+    },
+    {
+      "url": "data:image/svg+xml;utf8, <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 15 15'> <rect x='0.5' y='5.5' fill='%23F9D087' width='14' height='4'/> <path fill='%23F9B23E' d='M0,5v5h15V5H0z M14,9.001H1V6h13V9.001z'/> </svg>",
+      "description": "Yellow Dash"
+    },
+    {
+      "url": "data:image/svg+xml;utf8, <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 75'> <rect x='0.5' y='0.5' fill='forestgreen' width='75' height='75'/> <polyline points='23,38 30,56 41,38 53,19 38' style='fill:none;stroke:white;stroke-width:7'/> </svg>",
+      "description": "checkmark green"
+    },
+    {
+      "url": "data:image/svg+xml;utf8, <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 95'><polyline points='5,90 50,20 95,90' style='fill:red'/> <line x1='50' y1='38' x2='50' y2='70' style='fill:none;stroke:white;stroke-width:10'/><line x1='50' y1='80' x2='50' y2='85' style='fill:none;stroke:white;stroke-width:10'/> </svg>",
+      "description": "warning triangle2"
+    },
+    {
+      "description": "SSU Severity 1 - Dark Red #BF0E32",
+      "url": "data:image/svg+xml;utf8, <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'> <circle cx='50' cy='50' r='40' fill='%23BF0E32' width='14' height='7'/></svg>"
+    },
+    {
+      "description": "SSU Severity 2 - Bright Red #FF1243",
+      "url": "data:image/svg+xml;utf8, <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'> <circle cx='50' cy='50' r='40' fill='%23FF1243' width='14' height='7'/></svg>"
+    },
+    {
+      "description": "SSU Severity 3 - Yellow #FCEE65",
+      "url": "data:image/svg+xml;utf8, <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'> <circle cx='50' cy='50' r='40' fill='%23FCEE65' width='14' height='7'/></svg>"
+    },
+    {
+      "description": "SSU Severity 4 - Green #4C9BA1",
+      "url": "data:image/svg+xml;utf8, <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'> <circle cx='50' cy='50' r='40' fill='%234C9BA1' width='14' height='7'/></svg>"
+    },
+    {
+      "description": "SSU Severity 5 - Equinor Green #007079",
+      "url": "data:image/svg+xml;utf8, <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'> <circle cx='50' cy='50' r='40' fill='%23007079' width='14' height='7'/></svg>"
+    },
+    {
+      "description": "WCI Severity 1 - Dark Red",
+      "url": "data:image/svg+xml;utf8, <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'> <circle cx='50' cy='50' r='40' fill='%23BF0E32' width='14' height='7'/></svg>"
+    },
+    {
+      "description": "WCI Severity 2 - Yellow",
+      "url": "data:image/svg+xml;utf8, <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'> <circle cx='50' cy='50' r='40' fill='%23FCEE65' width='14' height='7'/></svg>"
+    },
+    {
+      "description": "WCI Severity 3 - Green",
+      "url": "data:image/svg+xml;utf8, <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'> <circle cx='50' cy='50' r='40' fill='%234C9BA1' width='14' height='7'/></svg>"
+    },
+    {
+      "description": "WCI Severity 4 - Grey",
+      "url": "data:image/svg+xml;utf8, <svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'> <circle cx='50' cy='50' r='40' fill='%23808080' width='14' height='7'/></svg>"
+    }
+  ]
+}
